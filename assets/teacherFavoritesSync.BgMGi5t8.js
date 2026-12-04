@@ -1,0 +1,1 @@
+import{g as e,n as r,p as a}from"./index-BJQD2VTd.js";function s(s){const t=(e("userInfo")||{}).username||e("username")||"";t&&r({url:a.getLoginUrl("/api/teacher_favorites/sync"),method:"POST",data:{teacher:t,items:Array.isArray(s)?s:[]},timeout:8e3})}export{s};
